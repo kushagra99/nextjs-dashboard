@@ -1,4 +1,4 @@
-import {Poppins, Lusitana} from '@next/font/google';
+import {Poppins, Lusitana} from 'next/font/google';
 
 export const poppins = Poppins({
     subsets: ['latin'],
