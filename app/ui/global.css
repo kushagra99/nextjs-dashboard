@@ -16,3 +16,8 @@ input[type='number']::-webkit-outer-spin-button {
   -webkit-appearance: none;
   margin: 0;
 }
+
+
+.btn-primary {
+  @apply px-4 py-2 bg-orange-600 text-white rounded-md hover:bg-red-700 hover:shadow-lg transition ease-in-out duration-500
+}
